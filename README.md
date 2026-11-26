@@ -52,7 +52,7 @@
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/seu-usuario/service-desk-python.git
+git clone https://github.com/seu-usuario/Governanca-MVP.git
 cd service-desk-python
 
 # 2. Crie e ative o ambiente virtual
