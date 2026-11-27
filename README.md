@@ -258,3 +258,20 @@ DATABASE_URL=postgresql+psycopg://servicedesk:servicedesk@localhost:5432/service
 ## 📄 Licença
 
 Distribuído sob a licença MIT. Consulte `LICENSE` para mais informações.
+
+---
+
+## 👥 Participantes
+
+| Participante | Função no projeto |
+|---|---|
+| Alysson Gomes | |
+| Aylanna Santos | Desenvolvimento do Dashboard |
+| Breno Felipe | Desenvolvimento do Dashboard |
+| Lindalva Evellyn | |
+| Matheus Peixoto | Desenvolvimento do Dashboard |
+| Natalia Maria | |
+| Natthan Gonçalves | |
+| Pedro Gutemberg | |
+
+---
