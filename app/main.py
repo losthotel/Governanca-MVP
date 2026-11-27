@@ -11,15 +11,23 @@ from app.schemas import RecommendationIn, RiskIn, ScenarioComparisonInput, Score
 from app.services import import_tickets, kpis
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
+from fastapi.middleware.cors import CORSMiddleware
 
 Base.metadata.create_all(bind=engine)
 app=FastAPI(title=settings.app_name, version="0.2.0")
-from fastapi.middleware.cors import CORSMiddleware
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
-app.mount("/static", StaticFiles(directory="."), name="static")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"]
+)
+
+app.mount("/static", StaticFiles(directory="app"), name="static")
 
 @app.get("/dashboard", include_in_schema=False)
-def dashboard_page(): return FileResponse("dashboard.html")
+def dashboard_page():
+    return FileResponse("app/dashboard.html")
 
 REQ=Counter('service_desk_http_requests_total','Total de requisicoes',['method','path','status'])
 LAT=Histogram('service_desk_http_request_duration_seconds','Duracao das requisicoes',['path'])

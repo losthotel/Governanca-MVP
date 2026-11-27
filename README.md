@@ -67,10 +67,7 @@ source .venv/bin/activate
 # 3. Instale as dependências
 pip install -r requirements.txt
 
-# 4. Configure as variáveis de ambiente
-cp .env.example .env
-
-# 5. Suba o servidor
+# 4. Suba o servidor
 uvicorn app.main:app --reload --port 8080
 ```
 
@@ -229,12 +226,13 @@ DATABASE_URL=postgresql+psycopg://servicedesk:servicedesk@localhost:5432/service
 ```
 .
 ├── app/
-│   ├── main.py        # Endpoints FastAPI
-│   ├── models.py      # Modelos SQLAlchemy
-│   ├── schemas.py     # Schemas Pydantic
-│   ├── services.py    # Lógica de negócio (import, KPIs)
-│   ├── database.py    # Configuração do banco
-│   └── config.py      # Variáveis de ambiente
+│   ├── main.py          # Endpoints FastAPI e configuração das rotas, incluindo o dashboard
+│   ├── dashboard.html   # Interface visual interativa do dashboard
+│   ├── models.py        # Modelos SQLAlchemy para as entidades do banco de dados
+│   ├── schemas.py       # Schemas Pydantic para validação de dados
+│   ├── services.py      # Lógica de negócio (importação de tickets e cálculo de KPIs)
+│   ├── database.py      # Configuração da conexão e gerenciamento do banco de dados
+│   └── config.py        # Configurações da aplicação e variáveis de ambiente
 ├── datasets/
 │   └── tickets_demo.csv   # Dados de demonstração
 ├── docs/
