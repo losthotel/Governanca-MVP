@@ -54,7 +54,7 @@
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/seu-usuario/Governanca-MVP.git
+git clone https://github.com/losthotel/Governanca-MVP.git
 cd Governanca-MVP
 
 # 2. Crie e ative o ambiente virtual
