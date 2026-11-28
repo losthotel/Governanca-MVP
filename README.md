@@ -84,27 +84,23 @@ uvicorn app.main:app --reload --port 8080
 
 ## 📊 Dashboard
 
-O dashboard interativo é servido diretamente pela API em `/dashboard`.  
-Para habilitá-lo, adicione ao `app/main.py` logo após `app = FastAPI(...)`:
+O dashboard interativo é integrado diretamente à API FastAPI e disponibilizado pela rota `/dashboard`.
 
-```python
-from fastapi.middleware.cors import CORSMiddleware
-from fastapi.staticfiles import StaticFiles
-from fastapi.responses import FileResponse
+O arquivo `dashboard.html` está localizado dentro da pasta `app/`, e sua exibição é configurada no arquivo `app/main.py`.
 
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
-app.mount("/static", StaticFiles(directory="."), name="static")
+Para acessar o dashboard, inicie o servidor:
 
-@app.get("/dashboard", include_in_schema=False)
-def dashboard_page():
-    return FileResponse("dashboard.html")
+```bash
+uvicorn app.main:app --reload --port 8080
 ```
 
-Coloque o arquivo `dashboard.html` na raiz do projeto e acesse:
+Em seguida, acesse:
 
-```
+```text
 http://localhost:8080/dashboard
 ```
+
+O dashboard apresenta indicadores, gráficos e recursos para análise e acompanhamento da governança de Service Desk.
 
 ---
 
