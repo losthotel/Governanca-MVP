@@ -241,7 +241,7 @@ Distribuído sob a licença MIT. Consulte `LICENSE` para mais informações.
 | Participante | Função no projeto |
 |---|---|
 | Alysson Gomes | Integração entre as partes individuais do primeiro relatório; Elaboração do segundo relatório (Segunda unidade) |
-| Aylanna Santos | Desenvolvimento do Dashboard |
+| Aylanna Santos | Escrita da etapa 5 (Alternativas Avaliadas) e desenvolvimento do Dashboard |
 | Breno Felipe | Desenvolvimento do Dashboard |
 | Lindalva Evellyn | Escrita da etapa 3 (Diagnóstico AS-IS baseado em dados) do primeiro relatório e apresentar o projeto posteriormente |
 | Matheus Peixoto | Desenvolvimento do Dashboard |
