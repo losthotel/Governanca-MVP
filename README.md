@@ -247,7 +247,7 @@ Distribuído sob a licença MIT. Consulte `LICENSE` para mais informações.
 | Matheus Peixoto | Desenvolvimento do Dashboard |
 | Natalia Maria | Escrita da etapa 4 (Modelo TO-BE e Governança); Organização das atividades do grupo e Confecção do slide para a apresentação|
 | Natthan Gonçalves | |
-| Pedro Gutemberg | |
+| Pedro Gutemberg |Análise do Dashboard e das etapas anteriores; organização para apresentação | 
 
 ---
 
