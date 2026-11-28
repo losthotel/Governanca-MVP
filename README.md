@@ -1,3 +1,5 @@
+
+
 # 🖥️ MVP Governança de Service Desk Multicanal
 
 <div align="center">
@@ -11,7 +13,7 @@
 
 **API REST + Dashboard interativo para governança e análise de tickets de suporte.**
 
-[Funcionalidades](#-funcionalidades) · [Início rápido](#-início-rápido) · [Dashboard](#-dashboard) · [API](#-api) · [Docker](#-docker) · [Variáveis](#-variáveis-de-ambiente)
+[Funcionalidades](#-funcionalidades) · [Início rápido](#-início-rápido) · [Dashboard](#-dashboard) · [API](#-api) · [Docker](#-docker)
 
 </div>
 
@@ -119,6 +121,7 @@ Invoke-RestMethod -Uri http://localhost:8080/api/v1/imports/tickets `
 ```
 
 **Resultado esperado:**
+
 ```json
 {
   "status": "COMPLETED",
@@ -198,25 +201,6 @@ docker run --rm -p 8080:8080 \
 
 ---
 
-## ⚙️ Variáveis de ambiente
-
-Consulte `.env.example` para a lista completa. As principais:
-
-| Variável | Padrão | Descrição |
-|---|---|---|
-| `APP_NAME` | `MVP Governanca de Service Desk` | Nome da aplicação |
-| `APP_ENV` | `local` | Ambiente (local / prod) |
-| `DATABASE_URL` | `sqlite:///./service_desk.db` | String de conexão ao banco |
-| `MAX_UPLOAD_BYTES` | `5242880` | Tamanho máximo de upload (5 MB) |
-
-### PostgreSQL
-
-```env
-DATABASE_URL=postgresql+psycopg://servicedesk:servicedesk@localhost:5432/servicedesk
-```
-
----
-
 ## 🗂️ Estrutura do projeto
 
 ```
@@ -228,22 +212,19 @@ DATABASE_URL=postgresql+psycopg://servicedesk:servicedesk@localhost:5432/service
 │   ├── schemas.py       # Schemas Pydantic para validação de dados
 │   ├── services.py      # Lógica de negócio (importação de tickets e cálculo de KPIs)
 │   ├── database.py      # Configuração da conexão e gerenciamento do banco de dados
-│   └── config.py        # Configurações da aplicação e variáveis de ambiente
+│   └── config.py        # Configurações da aplicação
 ├── datasets/
 │   └── tickets_demo.csv   # Dados de demonstração
-├── docs/
-│   └── dashboard-preview.png  # Screenshot do dashboard
 ├── scripts/
 │   ├── start.sh           # Script de inicialização
 │   └── smoke_test.sh      # Teste de fumaça
 ├── tests/
 │   ├── conftest.py
 │   └── test_api.py
-├── dashboard.html         # Dashboard interativo
+├── dashboard.png          # Preview do dashboard
 ├── Dockerfile
 ├── requirements.txt
 ├── requirements-dev.txt
-├── .env.example
 └── README.md
 ```
 
@@ -269,3 +250,4 @@ Distribuído sob a licença MIT. Consulte `LICENSE` para mais informações.
 | Pedro Gutemberg | |
 
 ---
+
