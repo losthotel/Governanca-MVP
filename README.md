@@ -262,7 +262,7 @@ Distribuído sob a licença MIT. Consulte `LICENSE` para mais informações.
 | Alysson Gomes | |
 | Aylanna Santos | Desenvolvimento do Dashboard |
 | Breno Felipe | Desenvolvimento do Dashboard |
-| Lindalva Evellyn | escrita da etapa 3 (Diagnóstico AS-IS baseado em dados) do primeiro relatório e apresentar o projeto posteriormente |
+| Lindalva Evellyn | Escrita da etapa 3 (Diagnóstico AS-IS baseado em dados) do primeiro relatório e apresentar o projeto posteriormente |
 | Matheus Peixoto | Desenvolvimento do Dashboard |
 | Natalia Maria | Escrita da etapa 4 (Modelo TO-BE e Governança); Organização das atividades do grupo e Confecção do slide para a apresentação|
 | Natthan Gonçalves | |
